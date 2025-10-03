@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+DataMatching/quora-question-pairs/
+DataMatching/quora-question-pairs.zip
+*.csv
+*.zip
